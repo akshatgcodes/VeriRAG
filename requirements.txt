@@ -5,7 +5,7 @@ transformers==5.20.2
 accelerate==1.15.0
 sentence-transformers==6.3.0
 faiss-cpu==1.16.0
-bm25s==0.3.16
+bm25s==0.3.17
 numpy==2.4.6
 requests==2.34.2
 urllib3==2.8.0
