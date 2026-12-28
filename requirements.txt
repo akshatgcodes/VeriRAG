@@ -10,8 +10,8 @@ numpy==2.4.6
 requests==2.34.2
 urllib3==2.8.1
 python-dotenv==1.2.4
-pypdf==7.4.1
-streamlit==1.68.0
+pypdf==7.4.2
+streamlit==1.69.0
 datasets==5.2.0
 pytest==9.2.0
 # Primary verifier. Optional: without it, VeriRAG falls back to the DeBERTa NLI verifier.
